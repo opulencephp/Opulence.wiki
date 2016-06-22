@@ -1,1 +1,1 @@
-Welcome to the Opulence wiki!
+For the official documentation, please visit [https://www.opulencephp.com/docs](https://www.opulencephp.com/docs).

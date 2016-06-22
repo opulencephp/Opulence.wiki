@@ -1,0 +1,1 @@
+- [ ] Add ability to force certain environment vars to be set, otherwise a RuntimeException will be thrown

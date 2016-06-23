@@ -2,7 +2,8 @@
 Nothing yet
 
 <h1>1.1.0</h1>
-- [ ] Add ability to force certain environment vars to be set, otherwise a RuntimeException will be thrown
+- [ ] Add ability to force certain environment vars to be set, otherwise a `\RuntimeException` will be thrown
+- [ ] Add nested array validation logic
 
 <h1>Any Version</h1>
 - [ ] Switch to using faster git subtree split to improve the time it takes to create tags
